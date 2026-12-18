@@ -1,14 +1,14 @@
 {
  "records": {
   "inputs": {
-   "zenodo": 24355196,
-   "doi": "10.5281/zenodo.24355196",
+   "zenodo": 25400409,
+   "doi": "10.5281/zenodo.25400409",
    "holds": "each fire's <fire>.npz and <fire>.dry.npz",
-   "licence": "CC BY 4.0 for my part, each source's own terms for its layers (bench/DATA-CREDITS.md)"
+   "licence": "CC BY 4.0 for the original work, each source's own terms for its layers (bench/DATA-CREDITS.md)"
   },
   "roads": {
-   "zenodo": 24355198,
-   "doi": "10.5281/zenodo.24355198",
+   "zenodo": 25400411,
+   "doi": "10.5281/zenodo.25400411",
    "holds": "each fire's <fire>.road.npy, distances to roads from OpenStreetMap",
    "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
   }

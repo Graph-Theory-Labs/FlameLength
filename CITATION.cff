@@ -16,8 +16,8 @@ references:
     authors:
       - family-names: Duran
         given-names: Matt
-    doi: "10.5281/zenodo.24355196"
-    url: "https://doi.org/10.5281/zenodo.24355196"
+    doi: "10.5281/zenodo.25400409"
+    url: "https://doi.org/10.5281/zenodo.25400409"
     license: CC-BY-4.0
     version: "0.1.0"
   - type: data
@@ -25,7 +25,7 @@ references:
     authors:
       - family-names: Duran
         given-names: Matt
-    doi: "10.5281/zenodo.24355198"
-    url: "https://doi.org/10.5281/zenodo.24355198"
+    doi: "10.5281/zenodo.25400411"
+    url: "https://doi.org/10.5281/zenodo.25400411"
     license: ODbL-1.0
     version: "0.1.0"

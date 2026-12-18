@@ -169,8 +169,8 @@ output, and some fires are off limits because they are reserved for future blind
 
 Citation metadata is in [CITATION.cff](CITATION.cff). The benchmark data is archived on Zenodo:
 
-- Fire inputs: [10.5281/zenodo.24355196](https://doi.org/10.5281/zenodo.24355196)
-- Road grids: [10.5281/zenodo.24355198](https://doi.org/10.5281/zenodo.24355198)
+- Fire inputs: [10.5281/zenodo.25400409](https://doi.org/10.5281/zenodo.25400409)
+- Road grids: [10.5281/zenodo.25400411](https://doi.org/10.5281/zenodo.25400411)
 
 ## License
 

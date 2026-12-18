@@ -34,8 +34,8 @@ per-fire results:
 uv run python bench/scores/elmfire/benchmark.py out.csv
 ```
 
-The data bundle has 65 files (0.68 GB) in two Zenodo records: [fire inputs](https://doi.org/10.5281/zenodo.24355196) and
-[road grids](https://doi.org/10.5281/zenodo.24355198).
+The data bundle has 65 files (0.68 GB) in two Zenodo records: [fire inputs](https://doi.org/10.5281/zenodo.25400409) and
+[road grids](https://doi.org/10.5281/zenodo.25400411).
 
 ## Method
 
