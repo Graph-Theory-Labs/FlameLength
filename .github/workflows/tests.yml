@@ -1,0 +1,25 @@
+name: tests
+
+# The tests that need neither a GPU nor the fire data. The rest need an NVIDIA card with the CUDA compiler, or the data, which a
+# hosted runner has none of: run those with plain `pytest` on a machine where the engine runs.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install Python and the locked dependencies
+        run: uv sync --locked
+      - name: Run the tests that need no GPU and no data
+        run: uv run pytest -m "not gpu and not data"

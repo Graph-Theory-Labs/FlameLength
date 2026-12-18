@@ -1,0 +1,34 @@
+{
+ "fires": 4,
+ "storms": 4,
+ "fit5 wind law": 0.1369,
+ "ELMFIRE frozen": 0.0967,
+ "wins": "2 of 4 (needs 3)",
+ "gain, 90 % interval resampling storms": [
+  0.0402,
+  -0.0246,
+  0.1382
+ ],
+ "passes": false,
+ "target 0.46": false,
+ "Rothermel with backing on, beside": 0.2264,
+ "area x real, fit5-wind": 10.431,
+ "first 12 h, fit5-wind": 0.1463,
+ "area x real, fit5-rothermel-back1": 5.518,
+ "first 12 h, fit5-rothermel-back1": 0.252,
+ "area x real, elmfire-frozen": 18.284,
+ "first 12 h, elmfire-frozen": 0.1007,
+ "GOES, elmfire-frozen: median error h, within 3 h": [
+  0.18,
+  0.646
+ ],
+ "GOES, fit5-rothermel-back1: median error h, within 3 h": [
+  2.21,
+  0.625
+ ],
+ "GOES, fit5-wind: median error h, within 3 h": [
+  1.21,
+  0.562
+ ],
+ "fit fires that could share a storm with an exam fire": {}
+}

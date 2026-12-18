@@ -1,0 +1,434 @@
+{
+ "about": "The picks fit5's stored scores ran under. A pick is a setting by its pool and number; its seed is 1001 plus the number. Each of the study's 19 fires ran under the pick made without its windstorm (`group`), and the blind exam's fires under the pick made with nothing left out (`new`), which is the setting a new fire takes. `new` holds that setting whole; the 19's numbers are in fit5-wind.json and fit5-rothermel.json, which carry another seed.",
+ "settled_seed": 1001,
+ "entries": {
+  "fit5-wind": {
+   "law": "wind",
+   "over": {},
+   "stored": {
+    "the 19": "fit5-final-wind-all.csv",
+    "the exam": "exam-fit5.csv"
+   },
+   "new": {
+    "pool": "wind2",
+    "k": 53,
+    "setting": {
+     "wind": 1.0,
+     "turn": 0.0,
+     "moist": 1.0,
+     "ulim": 1.0,
+     "lb": 0.444239061732134,
+     "lb_max": 8.0,
+     "crown_ros": 0.7416734088659158,
+     "crown_init": 1.0,
+     "foliar": 90.0,
+     "ember_rate": 0.003175466990071497,
+     "ember_dist": 2.7840956143737428,
+     "ember_lat": 0.1,
+     "ember_delay": 300.0,
+     "ember_pign": 0.7598156856089515,
+     "seed": 1054.0,
+     "law": 0.0,
+     "lin_q": 0.09803348273075768,
+     "lin_p": 1.7714492844556164,
+     "lin_h": -0.21610659772810964,
+     "wind_p": 0.0,
+     "hold_rate": 0.9472567699168244,
+     "hold_t0": 8.517161812855425,
+     "hold_ramp": 5.7106136568056325,
+     "hold_l": 1.9843947962569375,
+     "hold_d": 1884.812723210967,
+     "hold_w": 10.639986341150065,
+     "hold_sd": 2.0,
+     "t_flame": 0.0,
+     "t_range": 30.0,
+     "t_ember": 0.0,
+     "t_nbr": 0.0,
+     "t_gap": 10.0,
+     "t_wind": 1.0,
+     "t_burn": 1.0,
+     "t_embers": 0.0,
+     "t_q": 1.0,
+     "t_yard": 0.0,
+     "lin_GR": 0.02795619678125071,
+     "lin_GS": 0.10454304565059101,
+     "lin_SH": 0.03877261391519877,
+     "lin_TU": 0.024786141586777177,
+     "lin_TL": 0.004615474766870529,
+     "lin_SB": 0.05,
+     "live_herb": 30.0,
+     "live_woody": 60.0,
+     "GR": 1.8035519026016933,
+     "GS": 1.8035519026016933,
+     "SH": 1.8035519026016933,
+     "TU": 1.8035519026016933,
+     "TL": 1.8035519026016933,
+     "SB": 1.8035519026016933,
+     "ORCHARD": 0.1211964575694453,
+     "GAP": 0.12174062421597727,
+     "shape": 1.0,
+     "flank": 1.0,
+     "back": 0.9815955624400332,
+     "rate": 1.0,
+     "c_wind": 0.0,
+     "m_pow": 1.0
+    }
+   },
+   "fires": {
+    "thomas-2017": {
+     "group": "creek-2017",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "creek-2017": {
+     "group": "creek-2017",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "rye-2017": {
+     "group": "creek-2017",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "lilac-2017": {
+     "group": "creek-2017",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "canyon2-2017": {
+     "group": "canyon2-2017",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "woolsey-2018": {
+     "group": "hill-2018",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "hill-2018": {
+     "group": "hill-2018",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "saddleridge-2019": {
+     "group": "saddleridge-2019",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "tick-2019": {
+     "group": "tick-2019",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "easy-2019": {
+     "group": "copper-2019",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "maria-2019": {
+     "group": "copper-2019",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "cave-2019": {
+     "group": "cave-2019",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "silverado-2020": {
+     "group": "blueridge-2020",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "blueridge-2020": {
+     "group": "blueridge-2020",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "bond-2020": {
+     "group": "bond-2020",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "mountain-2024": {
+     "group": "mountain-2024",
+     "pool": "wind2",
+     "k": 6,
+     "seed": 1007.0
+    },
+    "franklin-2024": {
+     "group": "franklin-2024",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "hughes-2025": {
+     "group": "border2-2025",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "border2-2025": {
+     "group": "border2-2025",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "felicia-2024": {
+     "group": "None",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "ranch-2025": {
+     "group": "None",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "rosa-2025": {
+     "group": "None",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    },
+    "south-2023": {
+     "group": "None",
+     "pool": "wind2",
+     "k": 53,
+     "seed": 1054.0
+    }
+   }
+  },
+  "fit5-rothermel-back1": {
+   "law": "rothermel",
+   "over": {
+    "back": 1.0
+   },
+   "stored": {
+    "the 19": "fit5-final-rothermel-all-back1.csv",
+    "the exam": "exam-fit5.csv"
+   },
+   "new": {
+    "pool": "rothermel2",
+    "k": 2,
+    "setting": {
+     "wind": 0.8018675478462682,
+     "turn": 0.0,
+     "moist": 1.2478747696626282,
+     "ulim": 1.0,
+     "lb": 0.6610152486161879,
+     "lb_max": 8.0,
+     "crown_ros": 0.49399643668889015,
+     "crown_init": 1.0,
+     "foliar": 90.0,
+     "ember_rate": 0.035474942554546425,
+     "ember_dist": 0.7763344084062316,
+     "ember_lat": 0.1,
+     "ember_delay": 300.0,
+     "ember_pign": 0.420848470648892,
+     "seed": 1003.0,
+     "law": 1.0,
+     "lin_q": 0.07,
+     "lin_p": 1.0,
+     "lin_h": 0.0,
+     "wind_p": 0.0,
+     "hold_rate": 2.572084327160695,
+     "hold_t0": 17.58439999391885,
+     "hold_ramp": 13.35152924317206,
+     "hold_l": 8.954033805775019,
+     "hold_d": 3205.6281097506385,
+     "hold_w": 5.524035420713829,
+     "hold_sd": 0.8875633203968054,
+     "t_flame": 0.0,
+     "t_range": 30.0,
+     "t_ember": 0.0,
+     "t_nbr": 0.0,
+     "t_gap": 10.0,
+     "t_wind": 1.0,
+     "t_burn": 1.0,
+     "t_embers": 0.0,
+     "t_q": 1.0,
+     "t_yard": 0.0,
+     "lin_GR": 0.2,
+     "lin_GS": 0.15,
+     "lin_SH": 0.1,
+     "lin_TU": 0.08,
+     "lin_TL": 0.05,
+     "lin_SB": 0.05,
+     "live_herb": 30.0,
+     "live_woody": 60.0,
+     "GR": 0.7197759035158712,
+     "GS": 3.1892823628446556,
+     "SH": 0.9492978591549683,
+     "TU": 7.530404669132072,
+     "TL": 0.7815270580504533,
+     "SB": 1.0,
+     "ORCHARD": 0.1248347603038279,
+     "GAP": 0.05000000000000001,
+     "shape": 1.0,
+     "flank": 1.0,
+     "back": 1.0,
+     "rate": 1.0,
+     "c_wind": 0.0,
+     "m_pow": 1.0
+    }
+   },
+   "fires": {
+    "thomas-2017": {
+     "group": "creek-2017",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "creek-2017": {
+     "group": "creek-2017",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "rye-2017": {
+     "group": "creek-2017",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "lilac-2017": {
+     "group": "creek-2017",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "canyon2-2017": {
+     "group": "canyon2-2017",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "woolsey-2018": {
+     "group": "hill-2018",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "hill-2018": {
+     "group": "hill-2018",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "saddleridge-2019": {
+     "group": "saddleridge-2019",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "tick-2019": {
+     "group": "tick-2019",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "easy-2019": {
+     "group": "copper-2019",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "maria-2019": {
+     "group": "copper-2019",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "cave-2019": {
+     "group": "cave-2019",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "silverado-2020": {
+     "group": "blueridge-2020",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "blueridge-2020": {
+     "group": "blueridge-2020",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "bond-2020": {
+     "group": "bond-2020",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "mountain-2024": {
+     "group": "mountain-2024",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "franklin-2024": {
+     "group": "franklin-2024",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "hughes-2025": {
+     "group": "border2-2025",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "border2-2025": {
+     "group": "border2-2025",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "felicia-2024": {
+     "group": "None",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "ranch-2025": {
+     "group": "None",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "rosa-2025": {
+     "group": "None",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    },
+    "south-2023": {
+     "group": "None",
+     "pool": "rothermel2",
+     "k": 2,
+     "seed": 1003.0
+    }
+   }
+  }
+ }
+}

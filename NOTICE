@@ -1,0 +1,43 @@
+FlameLength
+Copyright 2026 Graph Theory Labs
+
+FlameLength is licensed under the MIT License (see LICENSE). This file lists
+the code it borrows from others, under those works' own licences.
+
+Third-party notices
+===================
+
+PCG hash
+--------
+
+The function `pcg` in src/flamelength/engine.cu and in
+web/firecore/firecore.wgsl is one step of the PCG family's 32-bit generator,
+with its default multiplier and increment, followed by its RXS-M-XS output
+permutation: the arithmetic of PCG_DEFAULT_MULTIPLIER_32,
+PCG_DEFAULT_INCREMENT_32 and pcg_output_rxs_m_xs_32_32 in the PCG library for C
+(https://github.com/imneme/pcg-c). It is written as a single hash function in
+the form given by Mark Jarzynski and Marc Olano, "Hash Functions for GPU
+Rendering", Journal of Computer Graphics Techniques 9(3), 2020.
+
+The PCG library is offered under the Apache License 2.0 or the MIT License, at
+the user's option. FlameLength uses it under the MIT License:
+
+    Copyright (c) 2014-2017 Melissa O'Neill and PCG Project contributors
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.

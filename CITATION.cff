@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: FlameLength
+type: software
+authors:
+  - family-names: Duran
+    given-names: Matt
+abstract: "A GPU wildfire-spread model and the blind test it was scored against, which it failed."
+repository-code: "https://github.com/Graph-Theory-Labs/FlameLength"
+url: "https://flamelength.com"
+license: MIT
+version: "0.1.0"
+references:
+  - type: data
+    title: "FlameLength benchmark inputs: 23 Southern California wildfires"
+    authors:
+      - family-names: Duran
+        given-names: Matt
+    doi: "10.5281/zenodo.24355196"
+    url: "https://doi.org/10.5281/zenodo.24355196"
+    license: CC-BY-4.0
+    version: "0.1.0"
+  - type: data
+    title: "FlameLength benchmark road grids from OpenStreetMap: 23 Southern California wildfires"
+    authors:
+      - family-names: Duran
+        given-names: Matt
+    doi: "10.5281/zenodo.24355198"
+    url: "https://doi.org/10.5281/zenodo.24355198"
+    license: ODbL-1.0
+    version: "0.1.0"

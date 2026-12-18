@@ -1,0 +1,473 @@
+{
+ "records": {
+  "inputs": {
+   "zenodo": 24355196,
+   "doi": "10.5281/zenodo.24355196",
+   "holds": "each fire's <fire>.npz and <fire>.dry.npz",
+   "licence": "CC BY 4.0 for my part, each source's own terms for its layers (bench/DATA-CREDITS.md)"
+  },
+  "roads": {
+   "zenodo": 24355198,
+   "doi": "10.5281/zenodo.24355198",
+   "holds": "each fire's <fire>.road.npy, distances to roads from OpenStreetMap",
+   "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+  }
+ },
+ "files": [
+  {
+   "path": "fire-engine/inputs/thomas-2017.npz",
+   "fire": "thomas-2017",
+   "record": "inputs",
+   "bytes": 87398620,
+   "sha256": "72b7a87e771992b126099f946221836ce7918fb63307713b5966876853032b00"
+  },
+  {
+   "path": "fire-engine/inputs/thomas-2017.dry.npz",
+   "fire": "thomas-2017",
+   "record": "inputs",
+   "bytes": 13671464,
+   "sha256": "19eacf5adfa75d82aac419f9cb15239be07d268d5a633c0fcf2ba51f921edd3a"
+  },
+  {
+   "path": "fire-engine/inputs/thomas-2017.road.npy",
+   "fire": "thomas-2017",
+   "record": "roads",
+   "bytes": 9113936,
+   "sha256": "c61cb0e35b08ea478c78fe0e467f46a6bbacbac395788e04ff0d32aa2bdcddb0"
+  },
+  {
+   "path": "fire-engine/inputs/creek-2017.npz",
+   "fire": "creek-2017",
+   "record": "inputs",
+   "bytes": 23740816,
+   "sha256": "1c2d7c54c2562f066dc9b7a31a3acda853006e371a7f7aa1a85d779044ba5c1f"
+  },
+  {
+   "path": "fire-engine/inputs/creek-2017.dry.npz",
+   "fire": "creek-2017",
+   "record": "inputs",
+   "bytes": 3679262,
+   "sha256": "b9f934f1d8cdbf0be879113ec231947c48a711e6d551304f4e3b1693b00b06b2"
+  },
+  {
+   "path": "fire-engine/inputs/creek-2017.road.npy",
+   "fire": "creek-2017",
+   "record": "roads",
+   "bytes": 2452468,
+   "sha256": "b7e37066e20aaa11363d3712a370c401bb0967ff482705f59e4b88ade788b348"
+  },
+  {
+   "path": "fire-engine/inputs/rye-2017.npz",
+   "fire": "rye-2017",
+   "record": "inputs",
+   "bytes": 19374542,
+   "sha256": "d263363f3f045a03bc6d29da1473e3ce11b64868b8ae2dd6b5203be1780f2fd7"
+  },
+  {
+   "path": "fire-engine/inputs/rye-2017.dry.npz",
+   "fire": "rye-2017",
+   "record": "inputs",
+   "bytes": 3029252,
+   "sha256": "89bb4fa3369a9f9c990ae2bc3dbd71e84e001141e7b83802df0cf6a6d367d6ee"
+  },
+  {
+   "path": "fire-engine/inputs/rye-2017.road.npy",
+   "fire": "rye-2017",
+   "record": "roads",
+   "bytes": 2019128,
+   "sha256": "eb8541c6cf965c4d5b167e71e87ba380579db4e45aa0e228226988ab519e49ce"
+  },
+  {
+   "path": "fire-engine/inputs/lilac-2017.npz",
+   "fire": "lilac-2017",
+   "record": "inputs",
+   "bytes": 16009932,
+   "sha256": "bb7471a6ced6c1374bcb05660bc20dbb4b5d9359ba21a7045f22d2881a5f17a0"
+  },
+  {
+   "path": "fire-engine/inputs/lilac-2017.dry.npz",
+   "fire": "lilac-2017",
+   "record": "inputs",
+   "bytes": 2489930,
+   "sha256": "59cbbe0d7607a796b28344270aa2cdc84f46a7a06a665dd95f84f81cbe20c729"
+  },
+  {
+   "path": "fire-engine/inputs/lilac-2017.road.npy",
+   "fire": "lilac-2017",
+   "record": "roads",
+   "bytes": 1659580,
+   "sha256": "4ee1fd79acafddfb9255e0f4e3b8ad868f709ea5666f50135461bb9c774f2848"
+  },
+  {
+   "path": "fire-engine/inputs/canyon2-2017.npz",
+   "fire": "canyon2-2017",
+   "record": "inputs",
+   "bytes": 20742654,
+   "sha256": "8965700505cc1c084dba50561eabb13420afaf775e8c6175db4662d113d347d9"
+  },
+  {
+   "path": "fire-engine/inputs/canyon2-2017.dry.npz",
+   "fire": "canyon2-2017",
+   "record": "inputs",
+   "bytes": 3227852,
+   "sha256": "ac2ab9cca65d2d32e3385b6735d19a2387782f5feb7a05812ca06f217980865f"
+  },
+  {
+   "path": "fire-engine/inputs/canyon2-2017.road.npy",
+   "fire": "canyon2-2017",
+   "record": "roads",
+   "bytes": 2151528,
+   "sha256": "155f78e9b39d6b59b1662a97b1ff93f619766ae15b511c58d147e48a6c60e69c"
+  },
+  {
+   "path": "fire-engine/inputs/woolsey-2018.npz",
+   "fire": "woolsey-2018",
+   "record": "inputs",
+   "bytes": 79806034,
+   "sha256": "3d6a5c50cda5f40d161ea8dd905b4e652db98b1336b063a776be4e2b7b1a97ec"
+  },
+  {
+   "path": "fire-engine/inputs/woolsey-2018.dry.npz",
+   "fire": "woolsey-2018",
+   "record": "inputs",
+   "bytes": 12318800,
+   "sha256": "16d1f7cbfd2ecdac7ba8936b28181f409a4a9d76501183da68f26170f3e6a803"
+  },
+  {
+   "path": "fire-engine/inputs/woolsey-2018.road.npy",
+   "fire": "woolsey-2018",
+   "record": "roads",
+   "bytes": 8212160,
+   "sha256": "e486616b020312979e695afa0367811a8e1ba665b6faf178cafb9c814f1b1681"
+  },
+  {
+   "path": "fire-engine/inputs/hill-2018.npz",
+   "fire": "hill-2018",
+   "record": "inputs",
+   "bytes": 19103776,
+   "sha256": "011aa67708c8a26660cc9408b026871f849785209e492e7fcc1c5a87076c51e1"
+  },
+  {
+   "path": "fire-engine/inputs/hill-2018.dry.npz",
+   "fire": "hill-2018",
+   "record": "inputs",
+   "bytes": 2973776,
+   "sha256": "f15e3a53411134ec6786d1a7ad9d078b02113b37e14efaee0d6fe156e6971d89"
+  },
+  {
+   "path": "fire-engine/inputs/hill-2018.road.npy",
+   "fire": "hill-2018",
+   "record": "roads",
+   "bytes": 1982144,
+   "sha256": "ba4e21701be4396a63273e7df7ecf9caa33e50337525be51b2ac3615d0ecc8a0"
+  },
+  {
+   "path": "fire-engine/inputs/saddleridge-2019.npz",
+   "fire": "saddleridge-2019",
+   "record": "inputs",
+   "bytes": 21863704,
+   "sha256": "eb5bde1b2014876be8644cc5be6354d8dab463a2881f715e0e344c64b7b585b5"
+  },
+  {
+   "path": "fire-engine/inputs/saddleridge-2019.dry.npz",
+   "fire": "saddleridge-2019",
+   "record": "inputs",
+   "bytes": 3372692,
+   "sha256": "d4449fc0122de2c7abaacb6681ecfc2864eb0f6cdc2237ba3af63bb77eaf0742"
+  },
+  {
+   "path": "fire-engine/inputs/saddleridge-2019.road.npy",
+   "fire": "saddleridge-2019",
+   "record": "roads",
+   "bytes": 2248088,
+   "sha256": "a2d2b4454d0c0945b60bcfe6064e4444723c698a1035719862746340dab60eab"
+  },
+  {
+   "path": "fire-engine/inputs/tick-2019.npz",
+   "fire": "tick-2019",
+   "record": "inputs",
+   "bytes": 16786598,
+   "sha256": "cef7d6a7d216439085d13270f763088feaafd6d5bd2bc8b73d4967e9c78d350a"
+  },
+  {
+   "path": "fire-engine/inputs/tick-2019.dry.npz",
+   "fire": "tick-2019",
+   "record": "inputs",
+   "bytes": 2607092,
+   "sha256": "9d374dc1232a2f72d24e2d0ea3acce3e6b318db5d19507b65ac16e4f58bc0c4e"
+  },
+  {
+   "path": "fire-engine/inputs/tick-2019.road.npy",
+   "fire": "tick-2019",
+   "record": "roads",
+   "bytes": 1737688,
+   "sha256": "177b064ec46718858471f414aa2fb5adf23ca4aea63fe605d51b86ae02ad91b2"
+  },
+  {
+   "path": "fire-engine/inputs/easy-2019.npz",
+   "fire": "easy-2019",
+   "record": "inputs",
+   "bytes": 10507594,
+   "sha256": "3cdcbd62e393e8522dcd4653486493196be46c444f64e8b2fda14ba1cb4845f9"
+  },
+  {
+   "path": "fire-engine/inputs/easy-2019.dry.npz",
+   "fire": "easy-2019",
+   "record": "inputs",
+   "bytes": 1630472,
+   "sha256": "d8a5ced9af01282ea96baf98b65125e429c8fa3e8bf342d988aa272a9d66528c"
+  },
+  {
+   "path": "fire-engine/inputs/easy-2019.road.npy",
+   "fire": "easy-2019",
+   "record": "roads",
+   "bytes": 1086608,
+   "sha256": "fb60d806deeadbbbd83bec2009bb3348bff9aeb829856a11dfbb23008340e695"
+  },
+  {
+   "path": "fire-engine/inputs/maria-2019.npz",
+   "fire": "maria-2019",
+   "record": "inputs",
+   "bytes": 22152844,
+   "sha256": "60e17dc699cd8cd8ede9a0376e3311561a04d2169d45e2ce68649cd7035b14dd"
+  },
+  {
+   "path": "fire-engine/inputs/maria-2019.dry.npz",
+   "fire": "maria-2019",
+   "record": "inputs",
+   "bytes": 3408476,
+   "sha256": "a2fca8539ff20db39068c73060c8c53ac4cfbdc30653e240e8406cc4ec09edde"
+  },
+  {
+   "path": "fire-engine/inputs/maria-2019.road.npy",
+   "fire": "maria-2019",
+   "record": "roads",
+   "bytes": 2271944,
+   "sha256": "f5f352a692daf0868e91aeaebbbb716a26bc470617f3da79b57e025cc563c236"
+  },
+  {
+   "path": "fire-engine/inputs/cave-2019.npz",
+   "fire": "cave-2019",
+   "record": "inputs",
+   "bytes": 13605426,
+   "sha256": "e7910c873778530b756b047f6aa90ea7aacb4b6b2b2a756700cf911d4db5344d"
+  },
+  {
+   "path": "fire-engine/inputs/cave-2019.dry.npz",
+   "fire": "cave-2019",
+   "record": "inputs",
+   "bytes": 2108912,
+   "sha256": "f879c377e9dab472d43e5c44748b5ade2f766acba0b2be02f2ef9061c1198c59"
+  },
+  {
+   "path": "fire-engine/inputs/cave-2019.road.npy",
+   "fire": "cave-2019",
+   "record": "roads",
+   "bytes": 1405568,
+   "sha256": "053ef9f6038a11e3e2d609568a99376bc32a0e7ca836a1fe8319a0b8bbcdee4c"
+  },
+  {
+   "path": "fire-engine/inputs/silverado-2020.npz",
+   "fire": "silverado-2020",
+   "record": "inputs",
+   "bytes": 21721630,
+   "sha256": "d5ae43c1c0ac004ac40cc29e68902799d8650517beee596a8606d7cd2f478fb0"
+  },
+  {
+   "path": "fire-engine/inputs/silverado-2020.dry.npz",
+   "fire": "silverado-2020",
+   "record": "inputs",
+   "bytes": 3369620,
+   "sha256": "0360a600b62b25d0d5252b516eb4ff6548c5fd2448d3e02c784b9e9b59eb58ac"
+  },
+  {
+   "path": "fire-engine/inputs/silverado-2020.road.npy",
+   "fire": "silverado-2020",
+   "record": "roads",
+   "bytes": 2246040,
+   "sha256": "8f24e231f9f81bf27f9ef62f81a2af8b9214cd911ea21028c6c3e3284e609087"
+  },
+  {
+   "path": "fire-engine/inputs/blueridge-2020.npz",
+   "fire": "blueridge-2020",
+   "record": "inputs",
+   "bytes": 21091682,
+   "sha256": "c43d66322f45bfc6f75484e74ce14983bf0db7ebd93cbab184d40c18d6a708ee"
+  },
+  {
+   "path": "fire-engine/inputs/blueridge-2020.dry.npz",
+   "fire": "blueridge-2020",
+   "record": "inputs",
+   "bytes": 3268832,
+   "sha256": "a6fad3b904debf487e9e3ca704915fd7454183dc6d485dff516d3c8f2481bfdd"
+  },
+  {
+   "path": "fire-engine/inputs/blueridge-2020.road.npy",
+   "fire": "blueridge-2020",
+   "record": "roads",
+   "bytes": 2178848,
+   "sha256": "6bde61f5474b93038239745c761cb91fab88aacc16f0d901558ce41c84273113"
+  },
+  {
+   "path": "fire-engine/inputs/bond-2020.npz",
+   "fire": "bond-2020",
+   "record": "inputs",
+   "bytes": 19596658,
+   "sha256": "868a72d65e38f99e91252af031203d483928557b1b84d42b5205c555c56cf0d1"
+  },
+  {
+   "path": "fire-engine/inputs/bond-2020.dry.npz",
+   "fire": "bond-2020",
+   "record": "inputs",
+   "bytes": 3037928,
+   "sha256": "d0bf18eee5949044c81f14fc2057c65af746662638a3f99fe59a78cd4907d516"
+  },
+  {
+   "path": "fire-engine/inputs/bond-2020.road.npy",
+   "fire": "bond-2020",
+   "record": "roads",
+   "bytes": 2024912,
+   "sha256": "f4db02fa1a60d7791e70f4c807c2069fbb5e3ea6106ca09de407f1c558e123c9"
+  },
+  {
+   "path": "fire-engine/inputs/mountain-2024.npz",
+   "fire": "mountain-2024",
+   "record": "inputs",
+   "bytes": 34068800,
+   "sha256": "3b53aa83c95e48a4916aa6eb081ee4fec3586c7123aa28f5f4136a04d779a620"
+  },
+  {
+   "path": "fire-engine/inputs/mountain-2024.dry.npz",
+   "fire": "mountain-2024",
+   "record": "inputs",
+   "bytes": 5267666,
+   "sha256": "c26b3ebfdc9fbfb31821031183f0ba7ba3549250860e34710a8f8f83a7d72db9"
+  },
+  {
+   "path": "fire-engine/inputs/mountain-2024.road.npy",
+   "fire": "mountain-2024",
+   "record": "roads",
+   "bytes": 3511404,
+   "sha256": "fe2f0b6e01bf97d1e598a15cb045cc1ed48685a69dc64c82298a086b3da2b6d6"
+  },
+  {
+   "path": "fire-engine/inputs/franklin-2024.npz",
+   "fire": "franklin-2024",
+   "record": "inputs",
+   "bytes": 13684866,
+   "sha256": "446a8a82636a8917339d60100abbbabae23c74eacaf352423b179a89e01d9547"
+  },
+  {
+   "path": "fire-engine/inputs/franklin-2024.dry.npz",
+   "fire": "franklin-2024",
+   "record": "inputs",
+   "bytes": 2099948,
+   "sha256": "5bdc705f6cfecbda146f6fcf9c3b5e5fb31b22609f32810b7ea8590c6cc4afe1"
+  },
+  {
+   "path": "fire-engine/inputs/franklin-2024.road.npy",
+   "fire": "franklin-2024",
+   "record": "roads",
+   "bytes": 1399592,
+   "sha256": "fe4364bd337fe921642c88cbc814037656eef732ed7c849dcaa7994f26aa005a"
+  },
+  {
+   "path": "fire-engine/inputs/hughes-2025.npz",
+   "fire": "hughes-2025",
+   "record": "inputs",
+   "bytes": 20118718,
+   "sha256": "77f931ba345eb9238887efb5bab897da7491d6c46e906f882142d08dad7b63cd"
+  },
+  {
+   "path": "fire-engine/inputs/hughes-2025.dry.npz",
+   "fire": "hughes-2025",
+   "record": "inputs",
+   "bytes": 3105644,
+   "sha256": "971698e91a9a4821fd3b3fe636e744490d432858c5b3cb7ceb55af8d2f528fc1"
+  },
+  {
+   "path": "fire-engine/inputs/hughes-2025.road.npy",
+   "fire": "hughes-2025",
+   "record": "roads",
+   "bytes": 2070056,
+   "sha256": "d0a20819ba8da51ee9a5221b49c625141877b2a9f9cd6a0c50a719919c7fa7e5"
+  },
+  {
+   "path": "fire-engine/inputs/border2-2025.npz",
+   "fire": "border2-2025",
+   "record": "inputs",
+   "bytes": 16261086,
+   "sha256": "7a216bcece68131be3d4bbf982f024597778ac6686ba2c6c30633336bd3460b4"
+  },
+  {
+   "path": "fire-engine/inputs/border2-2025.dry.npz",
+   "fire": "border2-2025",
+   "record": "inputs",
+   "bytes": 2527742,
+   "sha256": "4d211b62db914dd79796771335cd382db7278301cebab224fe797a5bcadbdb14"
+  },
+  {
+   "path": "fire-engine/inputs/border2-2025.road.npy",
+   "fire": "border2-2025",
+   "record": "roads",
+   "bytes": 1684788,
+   "sha256": "f00a5a5a38b0b68367f29cb288291e9655bac701248952b0ead26ab107915f24"
+  },
+  {
+   "path": "fire-engine/inputs/south-2023.npz",
+   "fire": "south-2023",
+   "record": "inputs",
+   "bytes": 14434479,
+   "sha256": "1accc705c75567be4d12dea044e6cef26beef668b634b90c8bd6cc0dd69f102a"
+  },
+  {
+   "path": "fire-engine/inputs/south-2023.road.npy",
+   "fire": "south-2023",
+   "record": "roads",
+   "bytes": 1491540,
+   "sha256": "0dd84c3bf46faed211c2f5f77c959fee25a4791d646f161d65b1ff7e0c0d0b0f"
+  },
+  {
+   "path": "fire-engine/inputs/felicia-2024.npz",
+   "fire": "felicia-2024",
+   "record": "inputs",
+   "bytes": 8079936,
+   "sha256": "d766925cbb7a27480e8b9f719964e7bc387ed76b2526c5d3223d2ccb55fb92cc"
+  },
+  {
+   "path": "fire-engine/inputs/felicia-2024.road.npy",
+   "fire": "felicia-2024",
+   "record": "roads",
+   "bytes": 831808,
+   "sha256": "238c92697e69a8fbd529516302fa661c7e6378168207ff6c338f97d76a69c888"
+  },
+  {
+   "path": "fire-engine/inputs/ranch-2025.npz",
+   "fire": "ranch-2025",
+   "record": "inputs",
+   "bytes": 13747425,
+   "sha256": "17a50b73ed57bf00ce8cc349b901535f8355b34b5767700b27f475a628dea774"
+  },
+  {
+   "path": "fire-engine/inputs/ranch-2025.road.npy",
+   "fire": "ranch-2025",
+   "record": "roads",
+   "bytes": 1415904,
+   "sha256": "bc91fef12d79f059896a26904025f38a77bc2de664634e8b5907c63c91b4ed82"
+  },
+  {
+   "path": "fire-engine/inputs/rosa-2025.npz",
+   "fire": "rosa-2025",
+   "record": "inputs",
+   "bytes": 11311278,
+   "sha256": "6dcc27c03761b0ed92fad7f007bd7df6f547c519e482dc227b7d3c444b77c633"
+  },
+  {
+   "path": "fire-engine/inputs/rosa-2025.road.npy",
+   "fire": "rosa-2025",
+   "record": "roads",
+   "bytes": 1170876,
+   "sha256": "6bd504b9bab5b5669ca2a452e1c7af6925ece4dee4f162194cacf4be3fb5daab"
+  }
+ ]
+}

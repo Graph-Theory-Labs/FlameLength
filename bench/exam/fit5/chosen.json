@@ -1,0 +1,446 @@
+{
+ "rothermel-all": {
+  "blueridge-2020": [
+   "rothermel2",
+   2
+  ],
+  "bond-2020": [
+   "rothermel2",
+   2
+  ],
+  "border2-2025": [
+   "rothermel2",
+   2
+  ],
+  "canyon2-2017": [
+   "rothermel2",
+   2
+  ],
+  "cave-2019": [
+   "rothermel2",
+   2
+  ],
+  "copper-2019": [
+   "rothermel2",
+   2
+  ],
+  "creek-2017": [
+   "rothermel2",
+   2
+  ],
+  "franklin-2024": [
+   "rothermel2",
+   2
+  ],
+  "hill-2018": [
+   "rothermel2",
+   2
+  ],
+  "mountain-2024": [
+   "rothermel2",
+   2
+  ],
+  "saddleridge-2019": [
+   "rothermel2",
+   2
+  ],
+  "tick-2019": [
+   "rothermel2",
+   2
+  ],
+  "None": [
+   "rothermel2",
+   2
+  ],
+  "eaton-2025": [
+   "rothermel2",
+   2
+  ],
+  "devil-2020": [
+   "rothermel2",
+   2
+  ],
+  "camp-2018": [
+   "rothermel2",
+   2
+  ],
+  "park-2024": [
+   "rothermel2",
+   2
+  ],
+  "glass-2020": [
+   "rothermel2",
+   2
+  ]
+ },
+ "rothermel-study": {
+  "blueridge-2020": [
+   "rothermel2",
+   27
+  ],
+  "bond-2020": [
+   "rothermel2",
+   2
+  ],
+  "border2-2025": [
+   "rothermel2",
+   2
+  ],
+  "canyon2-2017": [
+   "rothermel2",
+   2
+  ],
+  "cave-2019": [
+   "rothermel2",
+   2
+  ],
+  "copper-2019": [
+   "rothermel2",
+   2
+  ],
+  "creek-2017": [
+   "rothermel2",
+   2
+  ],
+  "franklin-2024": [
+   "rothermel2",
+   2
+  ],
+  "hill-2018": [
+   "rothermel2",
+   2
+  ],
+  "mountain-2024": [
+   "rothermel2",
+   2
+  ],
+  "saddleridge-2019": [
+   "rothermel2",
+   2
+  ],
+  "tick-2019": [
+   "rothermel2",
+   2
+  ],
+  "None": [
+   "rothermel2",
+   2
+  ],
+  "eaton-2025": [
+   "rothermel2",
+   2
+  ],
+  "devil-2020": [
+   "rothermel2",
+   2
+  ],
+  "camp-2018": [
+   "rothermel2",
+   2
+  ],
+  "park-2024": [
+   "rothermel2",
+   2
+  ],
+  "glass-2020": [
+   "rothermel2",
+   2
+  ]
+ },
+ "wind-all": {
+  "blueridge-2020": [
+   "wind2",
+   53
+  ],
+  "bond-2020": [
+   "wind2",
+   53
+  ],
+  "border2-2025": [
+   "wind2",
+   53
+  ],
+  "canyon2-2017": [
+   "wind2",
+   53
+  ],
+  "cave-2019": [
+   "wind2",
+   53
+  ],
+  "copper-2019": [
+   "wind2",
+   53
+  ],
+  "creek-2017": [
+   "wind2",
+   53
+  ],
+  "franklin-2024": [
+   "wind2",
+   53
+  ],
+  "hill-2018": [
+   "wind2",
+   53
+  ],
+  "mountain-2024": [
+   "wind2",
+   6
+  ],
+  "saddleridge-2019": [
+   "wind2",
+   53
+  ],
+  "tick-2019": [
+   "wind2",
+   53
+  ],
+  "None": [
+   "wind2",
+   53
+  ],
+  "eaton-2025": [
+   "wind2",
+   6
+  ],
+  "devil-2020": [
+   "wind2",
+   53
+  ],
+  "camp-2018": [
+   "wind2",
+   53
+  ],
+  "park-2024": [
+   "wind2",
+   53
+  ],
+  "glass-2020": [
+   "wind2",
+   53
+  ]
+ },
+ "wind-study": {
+  "blueridge-2020": [
+   "wind2",
+   53
+  ],
+  "bond-2020": [
+   "wind2",
+   53
+  ],
+  "border2-2025": [
+   "wind2",
+   53
+  ],
+  "canyon2-2017": [
+   "wind2",
+   53
+  ],
+  "cave-2019": [
+   "wind2",
+   53
+  ],
+  "copper-2019": [
+   "wind2",
+   53
+  ],
+  "creek-2017": [
+   "wind2",
+   16
+  ],
+  "franklin-2024": [
+   "wind2",
+   53
+  ],
+  "hill-2018": [
+   "wind2",
+   53
+  ],
+  "mountain-2024": [
+   "wind2",
+   6
+  ],
+  "saddleridge-2019": [
+   "wind2",
+   53
+  ],
+  "tick-2019": [
+   "wind2",
+   53
+  ],
+  "None": [
+   "wind2",
+   53
+  ],
+  "eaton-2025": [
+   "wind2",
+   6
+  ],
+  "devil-2020": [
+   "wind2",
+   53
+  ],
+  "camp-2018": [
+   "wind2",
+   53
+  ],
+  "park-2024": [
+   "wind2",
+   53
+  ],
+  "glass-2020": [
+   "wind2",
+   53
+  ]
+ },
+ "any-all": {
+  "blueridge-2020": [
+   "wind2",
+   53
+  ],
+  "bond-2020": [
+   "wind2",
+   53
+  ],
+  "border2-2025": [
+   "wind2",
+   53
+  ],
+  "canyon2-2017": [
+   "wind2",
+   53
+  ],
+  "cave-2019": [
+   "wind2",
+   53
+  ],
+  "copper-2019": [
+   "wind2",
+   53
+  ],
+  "creek-2017": [
+   "wind2",
+   53
+  ],
+  "franklin-2024": [
+   "wind2",
+   53
+  ],
+  "hill-2018": [
+   "wind2",
+   53
+  ],
+  "mountain-2024": [
+   "rothermel2",
+   2
+  ],
+  "saddleridge-2019": [
+   "wind2",
+   53
+  ],
+  "tick-2019": [
+   "wind2",
+   53
+  ],
+  "None": [
+   "wind2",
+   53
+  ],
+  "eaton-2025": [
+   "wind2",
+   6
+  ],
+  "devil-2020": [
+   "wind2",
+   53
+  ],
+  "camp-2018": [
+   "wind2",
+   53
+  ],
+  "park-2024": [
+   "rothermel2",
+   2
+  ],
+  "glass-2020": [
+   "wind2",
+   53
+  ]
+ },
+ "any-study": {
+  "blueridge-2020": [
+   "rothermel2",
+   27
+  ],
+  "bond-2020": [
+   "rothermel2",
+   2
+  ],
+  "border2-2025": [
+   "rothermel2",
+   2
+  ],
+  "canyon2-2017": [
+   "rothermel2",
+   2
+  ],
+  "cave-2019": [
+   "rothermel2",
+   2
+  ],
+  "copper-2019": [
+   "rothermel2",
+   2
+  ],
+  "creek-2017": [
+   "rothermel2",
+   2
+  ],
+  "franklin-2024": [
+   "rothermel2",
+   2
+  ],
+  "hill-2018": [
+   "rothermel2",
+   2
+  ],
+  "mountain-2024": [
+   "rothermel2",
+   2
+  ],
+  "saddleridge-2019": [
+   "rothermel2",
+   2
+  ],
+  "tick-2019": [
+   "rothermel2",
+   2
+  ],
+  "None": [
+   "rothermel2",
+   2
+  ],
+  "eaton-2025": [
+   "wind2",
+   6
+  ],
+  "devil-2020": [
+   "rothermel2",
+   2
+  ],
+  "camp-2018": [
+   "rothermel2",
+   2
+  ],
+  "park-2024": [
+   "rothermel2",
+   2
+  ],
+  "glass-2020": [
+   "rothermel2",
+   2
+  ]
+ }
+}

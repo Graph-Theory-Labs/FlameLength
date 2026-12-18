@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# The default data root, and anything the engine compiles or writes there
+/data/
+
+# Arrival grids and summaries from `flamelength run` in the working directory
+/*-fit5-*.npy
+/*-fit5-*.json
+
+# web
+node_modules/
+
+# macOS
+.DS_Store

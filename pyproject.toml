@@ -1,0 +1,78 @@
+[project]
+name = "flamelength"
+dynamic = ["version"]
+description = "A wildfire-spread engine for NVIDIA GPUs, with its scorer, its fitting and its input code"
+readme = "README.md"
+license = "MIT"
+# Run and tested on Python 3.12 only.
+requires-python = ">=3.12"
+keywords = ["wildfire", "fire spread", "level set", "CUDA", "GPU"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: GPU :: NVIDIA CUDA",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+# Everything the package's modules import, at the versions the fits ran on or newer. uv.lock pins them exactly.
+# Not a Python package, and so not listed: the engine itself needs an NVIDIA GPU of compute capability 8.0 or newer, its driver,
+# and the CUDA toolkit's compiler nvcc on the PATH at run time (core.py). The fetchers also call curl and unzip.
+dependencies = [
+    # the core, the scorer, the fits and the `flamelength` command
+    "numpy>=2.5",
+    "pandas>=3.1",
+    # fit.py redraws its settings from scipy's seeded Latin hypercube, so a fit's picks need the scipy that drew them (1.18)
+    "scipy>=1.18",
+    "pyarrow>=26",
+    # fetching a fire's maps, fuels and weather, and building its inputs
+    "shapely>=2.2",
+    "pyproj>=3.8",
+    "rasterio>=1.5",
+    "eccodes>=2.50",
+    "h5py>=3.16",
+    "xarray>=2026.7",
+    "netCDF4>=1.7",
+    # sources.py: shapefiles and a spreadsheet
+    "pyogrio>=0.13",
+    "openpyxl>=3.1",
+    # town_fit.py's scores
+    "scikit-learn>=1.9",
+    # strain.py reads situation reports
+    "pdfplumber>=0.11.10",
+    # audit.py's figures
+    "matplotlib>=3.10",
+]
+
+[project.urls]
+Repository = "https://github.com/Graph-Theory-Labs/FlameLength"
+Issues = "https://github.com/Graph-Theory-Labs/FlameLength/issues"
+
+[project.scripts]
+flamelength = "flamelength.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/flamelength/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/flamelength"]
+
+# A source distribution is the package and its tests, not the benchmark, the memos or the web core beside them.
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/pyproject.toml", "/uv.lock", "/README.md", "/LICENSE", "/NOTICE", "/CITATION.cff", "/KNOWN_ISSUES.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = [
+    "gpu: needs an NVIDIA GPU and the CUDA compiler nvcc; skipped on a machine without them",
+    "data: needs the fire data under FLAMELENGTH_DATA; skipped where it's missing",
+]
